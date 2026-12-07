@@ -1,2 +1,2 @@
 # Projeto-F.O.G.O-Dsin
-projeto de autoria própria, visando o primeiro lugar ou uma vaga na empresa kkkk
+projeto de autoria própria, simulação de pontos de atendimento e socorro em uma cidade .
